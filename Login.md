@@ -5,3 +5,6 @@ After that auth, token, and email should be stored.  As of now it is stored in N
 
 ## class ViewController
 */Home+Navigation/ViewController.swift*
+
+### Methods
+
